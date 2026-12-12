@@ -1,7 +1,7 @@
 [
   {
-    "collected_at_utc": "2026-12-12T00:41:22.837351+00:00",
-    "collected_at_tehran": "2026-12-12T04:11:22.837351+03:30",
+    "collected_at_utc": "2026-12-12T04:23:49.766708+00:00",
+    "collected_at_tehran": "2026-12-12T07:53:49.766708+03:30",
     "source": "tgju",
     "symbol": "usd",
     "asset_name": "دلار",
@@ -14,8 +14,8 @@
     "source_url": "https://www.tgju.org/profile/price_dollar_rl"
   },
   {
-    "collected_at_utc": "2026-12-12T00:41:25.189370+00:00",
-    "collected_at_tehran": "2026-12-12T04:11:25.189370+03:30",
+    "collected_at_utc": "2026-12-12T04:23:53.004876+00:00",
+    "collected_at_tehran": "2026-12-12T07:53:53.004876+03:30",
     "source": "tgju",
     "symbol": "gold18",
     "asset_name": "طلای 18 عیار",
@@ -28,8 +28,8 @@
     "source_url": "https://www.tgju.org/profile/geram18"
   },
   {
-    "collected_at_utc": "2026-12-12T00:41:27.517779+00:00",
-    "collected_at_tehran": "2026-12-12T04:11:27.517779+03:30",
+    "collected_at_utc": "2026-12-12T04:23:56.595403+00:00",
+    "collected_at_tehran": "2026-12-12T07:53:56.595403+03:30",
     "source": "tgju",
     "symbol": "sekee",
     "asset_name": "سکه امامی",
@@ -42,8 +42,8 @@
     "source_url": "https://www.tgju.org/profile/sekee"
   },
   {
-    "collected_at_utc": "2026-12-12T00:41:30.173607+00:00",
-    "collected_at_tehran": "2026-12-12T04:11:30.173607+03:30",
+    "collected_at_utc": "2026-12-12T04:23:59.980089+00:00",
+    "collected_at_tehran": "2026-12-12T07:53:59.980089+03:30",
     "source": "tgju",
     "symbol": "sekeb",
     "asset_name": "سکه بهار آزادی",
@@ -56,8 +56,8 @@
     "source_url": "https://www.tgju.org/profile/sekeb"
   },
   {
-    "collected_at_utc": "2026-12-12T00:41:32.954850+00:00",
-    "collected_at_tehran": "2026-12-12T04:11:32.954850+03:30",
+    "collected_at_utc": "2026-12-12T04:24:03.166758+00:00",
+    "collected_at_tehran": "2026-12-12T07:54:03.166758+03:30",
     "source": "tgju",
     "symbol": "nim",
     "asset_name": "نیم سکه",
@@ -70,8 +70,8 @@
     "source_url": "https://www.tgju.org/profile/nim"
   },
   {
-    "collected_at_utc": "2026-12-12T00:41:35.549095+00:00",
-    "collected_at_tehran": "2026-12-12T04:11:35.549095+03:30",
+    "collected_at_utc": "2026-12-12T04:24:06.152977+00:00",
+    "collected_at_tehran": "2026-12-12T07:54:06.152977+03:30",
     "source": "tgju",
     "symbol": "rob",
     "asset_name": "ربع سکه",
@@ -84,8 +84,8 @@
     "source_url": "https://www.tgju.org/profile/rob"
   },
   {
-    "collected_at_utc": "2026-12-12T00:41:38.131383+00:00",
-    "collected_at_tehran": "2026-12-12T04:11:38.131383+03:30",
+    "collected_at_utc": "2026-12-12T04:24:09.381832+00:00",
+    "collected_at_tehran": "2026-12-12T07:54:09.381832+03:30",
     "source": "tgju",
     "symbol": "gerami",
     "asset_name": "سکه گرمی",
