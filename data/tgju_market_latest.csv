@@ -1,8 +1,8 @@
 ﻿collected_at_utc,collected_at_tehran,source,symbol,asset_name,market,last_price,yesterday_price,price_change,price_change_percent,source_last_update,source_url
-2026-12-18T16:52:14.001635+00:00,2026-12-18T20:22:14.001635+03:30,tgju,usd,دلار,free,2865000,2865000,0,0,26 آذر,https://www.tgju.org/profile/price_dollar_rl
-2026-12-18T16:52:18.644338+00:00,2026-12-18T20:22:18.644338+03:30,tgju,gold18,طلای 18 عیار,domestic,251408000,251408000,0,0,26 آذر,https://www.tgju.org/profile/geram18
-2026-12-18T16:52:22.185211+00:00,2026-12-18T20:22:22.185211+03:30,tgju,sekee,سکه امامی,domestic,2539750000,,0,0,26 آذر,https://www.tgju.org/profile/sekee
-2026-12-18T16:52:26.052089+00:00,2026-12-18T20:22:26.052089+03:30,tgju,sekeb,سکه بهار آزادی,domestic,2486000000,2486000000,0,0,26 آذر,https://www.tgju.org/profile/sekeb
-2026-12-18T16:52:29.417029+00:00,2026-12-18T20:22:29.417029+03:30,tgju,nim,نیم سکه,domestic,1329800000,1329800000,0,0,26 آذر,https://www.tgju.org/profile/nim
-2026-12-18T16:52:35.252107+00:00,2026-12-18T20:22:35.252107+03:30,tgju,rob,ربع سکه,domestic,718900000,718900000,0,0,26 آذر,https://www.tgju.org/profile/rob
-2026-12-18T16:52:38.802945+00:00,2026-12-18T20:22:38.802945+03:30,tgju,gerami,سکه گرمی,domestic,360000000,360000000,0,0,26 آذر,https://www.tgju.org/profile/gerami
+2026-12-18T19:52:51.019797+00:00,2026-12-18T23:22:51.019797+03:30,tgju,usd,دلار,free,2865000,2865000,0,0,26 آذر,https://www.tgju.org/profile/price_dollar_rl
+2026-12-18T19:52:54.653179+00:00,2026-12-18T23:22:54.653179+03:30,tgju,gold18,طلای 18 عیار,domestic,251408000,251408000,0,0,26 آذر,https://www.tgju.org/profile/geram18
+2026-12-18T19:52:58.368953+00:00,2026-12-18T23:22:58.368953+03:30,tgju,sekee,سکه امامی,domestic,2539750000,2539750000,0,0,26 آذر,https://www.tgju.org/profile/sekee
+2026-12-18T19:53:01.889135+00:00,2026-12-18T23:23:01.889135+03:30,tgju,sekeb,سکه بهار آزادی,domestic,2486000000,2486000000,0,0,26 آذر,https://www.tgju.org/profile/sekeb
+2026-12-18T19:53:05.548312+00:00,2026-12-18T23:23:05.548312+03:30,tgju,nim,نیم سکه,domestic,1329800000,1329800000,0,0,26 آذر,https://www.tgju.org/profile/nim
+2026-12-18T19:53:09.113746+00:00,2026-12-18T23:23:09.113746+03:30,tgju,rob,ربع سکه,domestic,718900000,718900000,0,0,26 آذر,https://www.tgju.org/profile/rob
+2026-12-18T19:53:12.867856+00:00,2026-12-18T23:23:12.867856+03:30,tgju,gerami,سکه گرمی,domestic,360000000,360000000,0,0,26 آذر,https://www.tgju.org/profile/gerami
